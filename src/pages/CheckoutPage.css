@@ -1,0 +1,31 @@
+.checkout-page {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkout-card {
+    text-align: center;
+    padding: 4rem 2rem;
+    max-width: 600px;
+    width: 100%;
+}
+
+.success-icon {
+    color: var(--secondary);
+    margin-bottom: 2rem;
+}
+
+.checkout-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.checkout-message {
+    font-size: 1.125rem;
+    color: var(--text-muted);
+    margin-bottom: 3rem;
+    line-height: 1.6;
+}
